@@ -7,6 +7,7 @@ import { RadioGroup, RadioGroupItem } from './ui/radio-group';
 import { Label } from './ui/label';
 import { X, ChefHat } from 'lucide-react';
 import { Prato } from './CardapioDigital';
+import type { CheckedState } from '@radix-ui/react-checkbox';
 
 interface QuestionarioPreferenciasProps {
   pratos: Prato[];
@@ -196,8 +197,8 @@ export default function QuestionarioPreferencias({ pratos, onFechar, onSugestao 
                   <Checkbox
                     id={restricao.valor}
                     checked={preferencias.restricoesDietarias.includes(restricao.valor)}
-                    onCheckedChange={(checked) => {
-                      if (checked) {
+                    onCheckedChange={(checked: CheckedState) => {
+                      if (checked === true) {
                         atualizarPreferencia('restricoesDietarias', 
                           [...preferencias.restricoesDietarias, restricao.valor]
                         );

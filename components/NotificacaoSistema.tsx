@@ -127,7 +127,7 @@ export default function NotificacaoSistema({
         </CardContent>
       </Card>
 
-      <style jsx>{`
+      <style>{`
         @keyframes countdown {
           from { width: 100%; }
           to { width: 0%; }

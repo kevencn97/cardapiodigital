@@ -11,7 +11,7 @@ import ConfirmacaoExclusao from './components/ConfirmacaoExclusao';
 import FeedbackAdicaoItem from './components/FeedbackAdicaoItem';
 import { ProvedorTema } from './components/GerenciadorTema';
 import { useGerenciadorEstado } from './components/GerenciadorEstado';
-import { Toaster, toast } from "sonner@2.0.3";
+import { Toaster, toast } from "sonner";
 
 // Interface estendida para incluir ID único do pedido e observações
 export interface ItemPedidoEnviado extends ItemCarrinho {
