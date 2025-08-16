@@ -135,7 +135,7 @@ export default function CardapioDigital({
         } else if (categoriaSelecionada === "Peixes") {
           correspondeCategoria = prato.subcategoria === "Peixes";
         } else if (categoriaSelecionada === "Vegetariano") {
-          correspondeCategoria = prato.vegetariano || prato.vegano;
+          correspondeCategoria = (prato.vegetariano ?? false) || (prato.vegano ?? false);
         } else {
           correspondeCategoria = prato.categoria === categoriaSelecionada;
         }
